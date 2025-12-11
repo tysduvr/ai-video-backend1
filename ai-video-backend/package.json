@@ -1,0 +1,6 @@
+{
+  "name": "ai-video-backend",
+  "version": "1.0.0",
+  "main": "api/generateVideo.js",
+  "type": "module"
+}
